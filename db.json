@@ -1,0 +1,31 @@
+{
+  "alumnos": [
+    {
+      "nombre": "Ana",
+      "apellido": "Gomez",
+      "edad": 20,
+      "email": "ana@gmail.com",
+      "comision": "C",
+      "activo": true,
+      "id": "1"
+    },
+    {
+      "nombre": "Pablo",
+      "apellido": "González",
+      "edad": 23,
+      "email": "hernangoonzalez@gmail.com",
+      "comision": "A",
+      "activo": true,
+      "id": "w6T5BC_SovI"
+    },
+    {
+      "nombre": "Hernan",
+      "apellido": "gonzalez",
+      "edad": 25,
+      "email": "hernangoonzalez@gmail.com",
+      "comision": "C",
+      "activo": true,
+      "id": "SiQAMMeJCGw"
+    }
+  ]
+}

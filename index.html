@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Alumnos - Academia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Panel de Administración de Alumnos</h1>
+    </header>
+
+    <main>
+        <section id="formulario-seccion">
+            <h2 id="form-title">Agregar Alumno</h2>
+            <form id="alumno-form">
+                <input type="hidden" id="alumno-id"> <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="text" id="apellido" placeholder="Apellido" required>
+                <input type="number" id="edad" placeholder="Edad" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="text" id="comision" placeholder="Comisión (A, B, C)" required>
+                <button type="submit" id="btn-guardar">Guardar Alumno</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="listado-seccion">
+            <h2>Listado de la Comisión</h2>
+            <table border="1" id="tabla-alumnos">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Edad</th>
+                        <th>Email</th>
+                        <th>Comisión</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-tabla">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
